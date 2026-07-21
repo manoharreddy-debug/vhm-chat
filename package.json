@@ -1,0 +1,13 @@
+{
+  "name": "vhm-chat",
+  "version": "1.0.0",
+  "description": "VHM Org real-time chat — DMs, group channels, typing indicators, presence.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "mysql2": "^3.11.0"
+  },
+  "engines": { "node": ">=18" }
+}
